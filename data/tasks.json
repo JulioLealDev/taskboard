@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:10:43.939Z",
+  "updatedAt": "2026-12-02T10:10:46.465Z",
   "projects": [
     {
       "id": "wk9jkgnii09w",
@@ -128,15 +128,6 @@
       "project": "tm4gqq7ksiz4"
     },
     {
-      "id": "ijorbkacsi3e",
-      "title": "Artigo CSEDU",
-      "project": "za4qxj5jzp03",
-      "desc": "Escrever Regular paper para CSEDU",
-      "prio": "alta",
-      "due": "2026-12-01",
-      "col": "done"
-    },
-    {
       "id": "mzqrsqn9tj1u",
       "title": "Criar Documentario Saab",
       "project": "u5uo39vzacca",
@@ -144,6 +135,15 @@
       "prio": "media",
       "due": "2026-01-17",
       "col": "todo"
+    },
+    {
+      "id": "ijorbkacsi3e",
+      "title": "Artigo CSEDU",
+      "project": "za4qxj5jzp03",
+      "desc": "Escrever Regular paper para CSEDU",
+      "prio": "alta",
+      "due": "2026-12-01",
+      "col": "done"
     }
   ]
 }
