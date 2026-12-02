@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T15:34:14.884Z",
+  "updatedAt": "2026-12-02T10:09:56.054Z",
   "projects": [
     {
       "id": "wk9jkgnii09w",
@@ -126,6 +126,15 @@
       "prio": "media",
       "due": "2026-11-30",
       "project": "tm4gqq7ksiz4"
+    },
+    {
+      "id": "ijorbkacsi3e",
+      "title": "Artigo CSEDU",
+      "project": "za4qxj5jzp03",
+      "desc": "Escrever Regular paper para CSEDU",
+      "prio": "alta",
+      "due": "2026-12-01",
+      "col": "done"
     }
   ]
 }
