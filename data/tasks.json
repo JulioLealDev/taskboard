@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:58:43.065Z",
+  "updatedAt": "2026-12-04T16:59:11.351Z",
   "projects": [
     {
       "id": "wk9jkgnii09w",
@@ -162,6 +162,15 @@
       "prio": "media",
       "due": "2026-12-18",
       "col": "doing"
+    },
+    {
+      "id": "vn61jezvaiew",
+      "title": "Criar Posters In2Cop",
+      "project": "tm4gqq7ksiz4",
+      "desc": "",
+      "prio": "baixa",
+      "due": "2027-01-22",
+      "col": "todo"
     }
   ]
 }
