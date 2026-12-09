@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:58:11.590Z",
+  "updatedAt": "2026-12-09T13:58:13.774Z",
   "projects": [
     {
       "id": "wk9jkgnii09w",
@@ -119,15 +119,6 @@
       "project": "9v5j079k8vc7"
     },
     {
-      "id": "6v0xqlh09mvg",
-      "col": "todo",
-      "title": "Desenvolver e Adaptar App Luma",
-      "desc": "Integrar Voice Agent\nAjustar Design\nIntegrar Endpoints Diversos",
-      "prio": "alta",
-      "due": "2026-11-15",
-      "project": "tm4gqq7ksiz4"
-    },
-    {
       "id": "h3kj8eqhoc8y",
       "col": "todo",
       "title": "análise do Voice Agent",
@@ -170,6 +161,15 @@
       "desc": "",
       "prio": "baixa",
       "due": "2027-01-22",
+      "project": "tm4gqq7ksiz4"
+    },
+    {
+      "id": "6v0xqlh09mvg",
+      "col": "doing",
+      "title": "Desenvolver e Adaptar App Luma",
+      "desc": "Integrar Voice Agent\nAjustar Design\nIntegrar Endpoints Diversos",
+      "prio": "alta",
+      "due": "2026-11-15",
       "project": "tm4gqq7ksiz4"
     }
   ]
