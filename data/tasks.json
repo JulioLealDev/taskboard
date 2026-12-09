@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:58:13.774Z",
+  "updatedAt": "2026-12-09T13:58:26.486Z",
   "projects": [
     {
       "id": "wk9jkgnii09w",
@@ -169,7 +169,7 @@
       "title": "Desenvolver e Adaptar App Luma",
       "desc": "Integrar Voice Agent\nAjustar Design\nIntegrar Endpoints Diversos",
       "prio": "alta",
-      "due": "2026-11-15",
+      "due": "2026-01-15",
       "project": "tm4gqq7ksiz4"
     }
   ]
