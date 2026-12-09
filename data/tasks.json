@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:58:02.006Z",
+  "updatedAt": "2026-12-09T13:58:05.381Z",
   "projects": [
     {
       "id": "wk9jkgnii09w",
@@ -54,6 +54,15 @@
       "prio": "alta",
       "due": "2026-11-17",
       "project": "za4qxj5jzp03"
+    },
+    {
+      "id": "hqx2ngc99wld",
+      "col": "done",
+      "title": "Escrever Abstract In2Cop",
+      "desc": "",
+      "prio": "media",
+      "due": "2026-12-18",
+      "project": "tm4gqq7ksiz4"
     },
     {
       "id": "u72p54hczp04",
@@ -161,15 +170,6 @@
       "desc": "",
       "prio": "baixa",
       "due": "2027-01-22",
-      "project": "tm4gqq7ksiz4"
-    },
-    {
-      "id": "hqx2ngc99wld",
-      "col": "doing",
-      "title": "Escrever Abstract In2Cop",
-      "desc": "",
-      "prio": "media",
-      "due": "2026-12-18",
       "project": "tm4gqq7ksiz4"
     }
   ]
