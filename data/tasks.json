@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:59:11.351Z",
+  "updatedAt": "2026-12-09T13:58:02.006Z",
   "projects": [
     {
       "id": "wk9jkgnii09w",
@@ -155,22 +155,22 @@
       "project": "za4qxj5jzp03"
     },
     {
-      "id": "hqx2ngc99wld",
-      "title": "Escrever Abstract In2Cop",
-      "project": "tm4gqq7ksiz4",
-      "desc": "",
-      "prio": "media",
-      "due": "2026-12-18",
-      "col": "doing"
-    },
-    {
       "id": "vn61jezvaiew",
+      "col": "doing",
       "title": "Criar Posters In2Cop",
-      "project": "tm4gqq7ksiz4",
       "desc": "",
       "prio": "baixa",
       "due": "2027-01-22",
-      "col": "todo"
+      "project": "tm4gqq7ksiz4"
+    },
+    {
+      "id": "hqx2ngc99wld",
+      "col": "doing",
+      "title": "Escrever Abstract In2Cop",
+      "desc": "",
+      "prio": "media",
+      "due": "2026-12-18",
+      "project": "tm4gqq7ksiz4"
     }
   ]
 }
