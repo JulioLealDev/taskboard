@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:58:49.045Z",
+  "updatedAt": "2026-12-16T13:52:31.387Z",
   "projects": [
     {
       "id": "wk9jkgnii09w",
@@ -147,7 +147,7 @@
     },
     {
       "id": "tllkirzluqvu",
-      "col": "todo",
+      "col": "doing",
       "title": "Escrever Position Paper CSEDU",
       "desc": "",
       "prio": "media",
