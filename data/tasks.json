@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:52:46.777Z",
+  "updatedAt": "2026-12-16T13:52:49.740Z",
   "projects": [
     {
       "id": "wk9jkgnii09w",
@@ -128,6 +128,15 @@
       "project": "tm4gqq7ksiz4"
     },
     {
+      "id": "tllkirzluqvu",
+      "col": "todo",
+      "title": "Escrever Position Paper CSEDU",
+      "desc": "",
+      "prio": "media",
+      "due": "2026-12-21",
+      "project": "za4qxj5jzp03"
+    },
+    {
       "id": "ijorbkacsi3e",
       "col": "done",
       "title": "Artigo CSEDU",
@@ -153,15 +162,6 @@
       "prio": "baixa",
       "due": "2027-01-22",
       "project": "tm4gqq7ksiz4"
-    },
-    {
-      "id": "tllkirzluqvu",
-      "col": "doing",
-      "title": "Escrever Position Paper CSEDU",
-      "desc": "",
-      "prio": "media",
-      "due": "2026-12-21",
-      "project": "za4qxj5jzp03"
     },
     {
       "id": "6v0xqlh09mvg",
